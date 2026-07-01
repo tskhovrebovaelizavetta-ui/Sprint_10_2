@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","69","Успешная авторизация ранее зарегистрированного пользователя","tests","2026-06-28","passed","2026-06-28","TestAuthorization","test_authorization","",""
+"","61","Успешное создание объявления в категории «Хобби»","tests","2026-06-28","passed","2026-06-28","TestCreateListing","test_create_listing","",""
+"","66","Успешное редактирование поля своего объявления","tests","2026-06-28","passed","2026-06-28","TestUpdateOffer","test_update_offer","",""
+"","61","Редактирование чужого объявления недоступно","tests","2026-06-28","passed","2026-06-28","TestUpdateOffer","test_update_offer","",""
+"","57","Успешная регистрация нового пользователя с уникальным email","tests","2026-06-28","passed","2026-06-28","TestRegistration","test_registration","",""
+"","62","Повторная регистрация уже существующего пользователя","tests","2026-06-28","passed","2026-06-28","TestRegistration","test_registration","",""
+"","65","Успешное удаление своего объявления","tests","2026-06-28","passed","2026-06-28","TestDeleteListing","test_delete_listing","",""
