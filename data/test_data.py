@@ -2,8 +2,6 @@ class UserData:
     """Тестовые данные пользователя."""
 
     DEFAULT_PASSWORD = "123456789"
-    # Email для негативного сценария «повторная регистрация».
-    # Регистрируется один раз фикстурой, далее используется как уже существующий.
     EXISTING_EMAIL = "existing_user_desk@yandex.ru"
 
 
@@ -21,6 +19,16 @@ class ListingData:
 
     UPDATED_NAME = "Обновлённое название объявления"
     UPDATED_PRICE = "25000"
+
+    # ВЫНЕСЛИ ТЕСТОВЫЕ ДАННЫЕ СНАРУЖИ (Замечание ревьюера №3)
+    PRECONDITION_FIELDS = {
+        "name": "Объявление для предусловия",
+        "category": "Хобби",
+        "condition": "Новый",
+        "city": "Москва",
+        "description": "Описание объявления для предусловия теста",
+        "price": "5000",
+    }
 
 
 class StatusCode:

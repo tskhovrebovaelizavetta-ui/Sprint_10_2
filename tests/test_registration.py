@@ -1,6 +1,6 @@
 import allure
 
-from data.test_data import StatusCode
+from data.test_data import StatusCode, UserData
 from utils.data_generator import generate_email
 
 
@@ -10,7 +10,7 @@ class TestRegistration:
     @allure.title("Успешная регистрация нового пользователя с уникальным email")
     def test_signup_with_unique_email_succeeds(self, api_client):
         email = generate_email()
-        response = api_client.register(email, "123456789")
+        response = api_client.register(email, UserData.DEFAULT_PASSWORD)
 
         assert response.status_code in (StatusCode.OK, StatusCode.CREATED)
 
